@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>&lt; Nayla.dev /&gt; - Personal Portfolio</title>
+    <!-- Import Google Fonts: JetBrains Mono for monospace, Outfit for headers & descriptions -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="lavender">
+
+    <!-- Interactive Background Canvas (Grid Nodes Particles) -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor Aura (Follower) -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">&lt;</span>Nayla<span class="logo-accent">.dev /&gt;</span>
+            </a>
+
+            <div class="header-right">
+                <!-- Theme Accent Customizer -->
+                <div class="theme-customizer">
+                    <button class="theme-toggle-btn" aria-label="Ganti Warna Aksen" id="theme-btn">
+                        <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <span class="theme-btn-text">Colors</span>
+                    </button>
+                    <div class="theme-dropdown" id="theme-dropdown">
+                        <span class="theme-dropdown-title">Aksen Warna</span>
+                        <div class="theme-options">
+                            <button class="theme-opt lavender active" data-theme="lavender"
+                                title="Lavender Orchid"></button>
+                            <button class="theme-opt cyan" data-theme="cyan" title="Cyberpunk Cyan"></button>
+                            <button class="theme-opt green" data-theme="green" title="Emerald Matrix"></button>
+                            <button class="theme-opt pink" data-theme="pink" title="Sakura Pink"></button>
+                            <button class="theme-opt peach" data-theme="peach" title="Peach Gold"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="mobile-nav-toggle" aria-label="Toggle Navigation" id="mobile-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#hobi" class="nav-link">Gaming</a>
+                <a href="#wishlist" class="nav-link">Wishlist</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="badge-wrapper">
+                    <span class="chill-badge">
+                        <span class="badge-dot"></span>
+                        Vibe: Aesthetic Coding & Chill ☕✨
+                    </span>
+                </div>
+
+                <h1 class="hero-title">&lt; Hello World, I'm Nayla /&gt;</h1>
+
+                <p class="hero-tagline">
+                    Anak SMK yang demen nongkrongin baris kode sambil ditemani kopi hangat,
+                    dan hobi nge-game buat nge-refresh otak pas pusing mikirin bug. 🎮💻
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#about" class="btn btn-primary">Kenalan Yuk!</a>
+                    <a href="#hobi" class="btn btn-secondary">Lihat Game</a>
+                </div>
+            </div>
+
+            <div class="hero-scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse-icon">
+                        <span class="mouse-wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">01.</span>
+                    <h2 class="section-title">Biodata Diri</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Column 1: Interactive Terminal Shell Simulator -->
+                    <div class="about-card terminal-card" id="terminal-card">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot dot-red" title="Close"></span>
+                                <span class="dot dot-yellow" title="Minimize"></span>
+                                <span class="dot dot-green" title="Maximize"></span>
+                            </div>
+                            <div class="terminal-tabs-nav">
+                                <div class="terminal-tab active">
+                                    <svg class="terminal-tab-icon" fill="none" stroke="currentColor" stroke-width="2"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                        </path>
+                                    </svg>
+                                    <span>nayla-shell.sh</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="terminal-body" id="terminal-body">
+                            <div class="terminal-output" id="terminal-output">
+                                <div class="terminal-line">// Halo! Selamat datang di terminal interaktif Nayla.</div>
+                                <div class="terminal-line">// Coba ketik <span class="text-glow">'help'</span> lalu
+                                    tekan Enter untuk opsi menu.</div>
+                                <div class="terminal-line"><br></div>
+                            </div>
+                            <div class="terminal-input-wrapper">
+                                <span class="terminal-prompt">guest@nayla-dev:~$</span>
+                                <input type="text" class="terminal-input" id="terminal-input" autocomplete="off"
+                                    placeholder="ketik perintah di sini..." aria-label="Terminal Input">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Detailed Info, Major, & Social Links -->
+                    <div class="about-info">
+                        <h3 class="info-greet">Halo rek! 👋</h3>
+                        <p class="info-desc">
+                            Biasa dipanggil <strong>Nayla</strong>. Saat ini saya bersekolah di <strong>SMK Umar Fatah
+                                Rembang</strong>.
+                            Saya sangat menyukai dunia pemrograman, menyusun antarmuka visual yang estetik, dan
+                            menyelesaikannya lewat baris kode yang elegan.
+                        </p>
+
+                        <!-- Jurusan Placeholder Box -->
+                        <div class="jurusan-container">
+                            <span class="label">Jurusan Sekolah</span>
+                            <!-- ========================================================== -->
+                            <!-- EDIT DI SINI: Gantilah teks di dalam tag <h4> di bawah ini -->
+                            <!-- dengan jurusan sekolah Anda. Contoh: "Rekayasa Perangkat Lunak" -->
+                            <!-- ========================================================== -->
+                            <div class="jurusan-badge">
+                                <svg class="badge-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                                <h4 class="jurusan-text">Rekayasa Perangkat Lunak (RPL)</h4>
+                            </div>
+                            <span class="jurusan-tip">// Fokus pada Pemrograman & Pengembangan Perangkat Lunak</span>
+                        </div>
+
+                        <!-- Social Media Links -->
+                        <div class="social-wrapper">
+                            <span class="label">Temukan Saya Di</span>
+                            <div class="social-links">
+                                <!-- ========================================================== -->
+                                <!-- EDIT DI SINI: Masukkan link Instagram Anda pada href="..." -->
+                                <!-- ========================================================== -->
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn instagram"
+                                    title="Instagram">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                    </svg>
+                                    <span>Instagram</span>
+                                </a>
+
+                                <!-- ========================================================== -->
+                                <!-- EDIT DI SINI: Masukkan link GitHub Anda pada href="..." -->
+                                <!-- ========================================================== -->
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn github"
+                                    title="GitHub">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                        </path>
+                                    </svg>
+                                    <span>GitHub</span>
+                                </a>
+
+                                <!-- ========================================================== -->
+                                <!-- EDIT DI SINI: Masukkan link LinkedIn Anda pada href="..." -->
+                                <!-- ========================================================== -->
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn linkedin"
+                                    title="LinkedIn">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                        </path>
+                                        <rect x="2" y="9" width="4" height="12"></rect>
+                                        <circle cx="4" cy="4" r="2"></circle>
+                                    </svg>
+                                    <span>LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobi Section -->
+        <section id="hobi" class="hobi-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">02.</span>
+                    <h2 class="section-title">Hobi Terbesar</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="hobi-wrapper">
+                    <!-- Interactive Gamer Identity Card Dashboard -->
+                    <div class="game-card" id="game-card">
+                        <div class="game-card-accent"></div>
+                        <div class="game-card-header">
+                            <div class="gaming-status">
+                                <span class="status-pulse"></span>
+                                <span class="status-text">Status: Ready to Play</span>
+                            </div>
+                            <svg class="game-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="6" width="20" height="12" rx="3"></rect>
+                                <line x1="6" y1="12" x2="10" y2="12"></line>
+                                <line x1="8" y1="10" x2="8" y2="14"></line>
+                                <line x1="15" y1="13" x2="15.01" y2="13"></line>
+                                <line x1="18" y1="11" x2="18.01" y2="11"></line>
+                            </svg>
+                        </div>
+
+                        <!-- Dashboard Tabs -->
+                        <div class="game-tabs">
+                            <button class="game-tab active" data-tab="story">Story</button>
+                            <button class="game-tab" data-tab="stats">Gamer Stats</button>
+                            <button class="game-tab" data-tab="mabar">Mabar Info</button>
+                        </div>
+
+                        <div class="game-card-content">
+                            <!-- Tab Content: Story -->
+                            <div class="tab-pane active" id="tab-story">
+                                <h3 class="game-title">Main Game 🎮</h3>
+                                <p class="game-desc">
+                                    Bagi saya, bermain game bukan sekadar membuang waktu. Game adalah media melatih
+                                    refleks,
+                                    mengasah strategi pemecahan masalah (logic solving), dan tentunya sarana hiburan
+                                    terbaik
+                                    setelah seharian berkutat di depan baris kode. Menyeimbangkan taktik dalam game dan
+                                    logika
+                                    pemrograman adalah kombinasi santai terbaik!
+                                </p>
+                            </div>
+
+                            <!-- Tab Content: Gamer Stats -->
+                            <div class="tab-pane" id="tab-stats">
+                                <h3 class="game-title">Gamer Attributes 📊</h3>
+                                <div class="gamer-metrics">
+                                    <div class="metric-row">
+                                        <span class="metric-name">Aim / Accuracy</span>
+                                        <div class="metric-bar-bg">
+                                            <div class="metric-bar-fill" style="width: 85%"></div>
+                                        </div>
+                                        <span class="metric-pct">85%</span>
+                                    </div>
+                                    <div class="metric-row">
+                                        <span class="metric-name">Logic Strategy</span>
+                                        <div class="metric-bar-bg">
+                                            <div class="metric-bar-fill" style="width: 90%"></div>
+                                        </div>
+                                        <span class="metric-pct">90%</span>
+                                    </div>
+                                    <div class="metric-row">
+                                        <span class="metric-name">Tilt Resistance</span>
+                                        <div class="metric-bar-bg">
+                                            <div class="metric-bar-fill" style="style-placeholder; width: 75%"></div>
+                                        </div>
+                                        <span class="metric-pct">75%</span>
+                                    </div>
+                                    <div class="metric-row">
+                                        <span class="metric-name">Co-op Teamwork</span>
+                                        <div class="metric-bar-bg">
+                                            <div class="metric-bar-fill" style="width: 95%"></div>
+                                        </div>
+                                        <span class="metric-pct">95%</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tab Content: Mabar -->
+                            <div class="tab-pane" id="tab-mabar">
+                                <h3 class="game-title">Lobby & Co-op Details 📡</h3>
+                                <p class="game-desc" style="margin-bottom: 20px;">
+                                    Yuk mabar rek! Tertarik buat push rank, join room santai, atau bahas projekan seru?
+                                    Salin ID Discord saya di bawah ini dan langsung add ya!
+                                </p>
+                                <div class="discord-copy-box">
+                                    <span class="discord-tag">Nayla#1234</span>
+                                    <button class="discord-btn" id="discord-copy-btn">
+                                        <svg class="copy-icon" fill="none" stroke="currentColor" stroke-width="2"
+                                            viewBox="0 0 24 24" id="discord-copy-svg">
+                                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                            <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                                        </svg>
+                                        <span id="discord-btn-text">Copy ID</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Fun gamer decorative footer -->
+                        <div class="game-card-footer">
+                            <span class="console-label">LEVEL UP</span>
+                            <span class="console-label">PLAYER 1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wishlist Section -->
+        <section id="wishlist" class="wishlist-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">03.</span>
+                    <h2 class="section-title">5 Wishlist Nayla</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <p class="wishlist-subtitle">Impian besar yang memacu semangat saya untuk terus belajar dan produktif
+                    setiap hari:</p>
+
+                <!-- Interactive Completion Tracker -->
+                <div class="wishlist-tracker-card">
+                    <div class="tracker-info">
+                        <span class="tracker-title">Progres Impian</span>
+                        <span class="tracker-percentage" id="tracker-pct">20%</span>
+                    </div>
+                    <div class="tracker-bar">
+                        <div class="tracker-fill" id="tracker-fill" style="width: 20%"></div>
+                    </div>
+                    <div class="tracker-quote" id="tracker-quote">Tandai wishlist di bawah untuk memproses impian! ✨
+                    </div>
+                </div>
+
+                <div class="wishlist-grid" id="wishlist-grid">
+                    <!-- Wish 1 -->
+                    <div class="wish-item" data-points="20">
+                        <button class="wish-checkbox-btn" aria-label="Toggle Wish">
+                            <div class="wish-checkbox">
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="wish-content">
+                            <h4 class="wish-title">iPhone 17</h4>
+                            <p class="wish-status">Status: Menabung bertahap 💸</p>
+                        </div>
+                    </div>
+
+                    <!-- Wish 2 -->
+                    <div class="wish-item" data-points="20">
+                        <button class="wish-checkbox-btn" aria-label="Toggle Wish">
+                            <div class="wish-checkbox">
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="wish-content">
+                            <h4 class="wish-title">Macbook Terbaru</h4>
+                            <p class="wish-status">Status: Biar kompilasi coding makin satset 💻</p>
+                        </div>
+                    </div>
+
+                    <!-- Wish 3 -->
+                    <div class="wish-item" data-points="20">
+                        <button class="wish-checkbox-btn" aria-label="Toggle Wish">
+                            <div class="wish-checkbox">
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="wish-content">
+                            <h4 class="wish-title">Mobil Lamborghini</h4>
+                            <p class="wish-status">Status: Masih terparkir di mimpi indah 🚗💨</p>
+                        </div>
+                    </div>
+
+                    <!-- Wish 4 -->
+                    <div class="wish-item" data-points="20">
+                        <button class="wish-checkbox-btn" aria-label="Toggle Wish">
+                            <div class="wish-checkbox">
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="wish-content">
+                            <h4 class="wish-title">Rumah Mewah 5 Lantai</h4>
+                            <p class="wish-status">Status: Biar luas untuk setup PC idaman 🏡</p>
+                        </div>
+                    </div>
+
+                    <!-- Wish 5 (Pre-checked by default) -->
+                    <div class="wish-item completed-style" data-points="20" id="wish-heaven">
+                        <button class="wish-checkbox-btn" aria-label="Toggle Wish">
+                            <div class="wish-checkbox checked">
+                                <svg class="check-icon active" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="wish-content">
+                            <h4 class="wish-title">Masuk Surga</h4>
+                            <p class="wish-status completed">Status: Paling utama & Harapan Terbesar! Aamiin 🤲✨</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-text">Dibuat dengan 💜 &amp; ☕ oleh Nayla. &copy; 2026. All Rights Reserved.</p>
+            <p class="footer-tech">// HTML5 | Vanilla CSS | Pure Interactive JS</p>
+        </div>
+    </footer>
+
+    <!-- Canvas Confetti Overlay -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- ==========================================================================
+       VANILLA JAVASCRIPT LOGIC
+       ========================================================================== -->
+    <script>
+        /* --------------------------------------------------------------------------
+           1. MOUSE FOLLOW GLOW EFFECT
+           -------------------------------------------------------------------------- */
+        const cursorGlow = document.getElementById('cursor-glow');
+        let mouseX = 0, mouseY = 0;
+        let currentX = 0, currentY = 0;
+
+        window.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+
+        // Smooth follower animation
+        function animateCursorGlow() {
+            const dx = mouseX - currentX;
+            const dy = mouseY - currentY;
+            currentX += dx * 0.15;
+            currentY += dy * 0.15;
+
+            cursorGlow.style.left = `${currentX}px`;
+            cursorGlow.style.top = `${currentY}px`;
+
+            requestAnimationFrame(animateCursorGlow);
+        }
+        animateCursorGlow();
+
+
+        /* --------------------------------------------------------------------------
+           2. INTERACTIVE PARTICLES BACKGROUND CANVAS
+           -------------------------------------------------------------------------- */
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        const maxParticles = 65;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 1.5 + 0.5;
+                this.speedX = Math.random() * 0.3 - 0.15;
+                this.speedY = Math.random() * 0.3 - 0.15;
+                this.alpha = Math.random() * 0.5 + 0.2;
+            }
+
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+                if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+            }
+
+            draw() {
+                // Get active primary color from style properties
+                const activeColor = getComputedStyle(document.body).getPropertyValue('--accent-primary-rgb').trim();
+                ctx.fillStyle = `rgba(${activeColor}, ${this.alpha})`;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        for (let i = 0; i < maxParticles; i++) {
+            particles.push(new Particle());
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Draw interactive line networks
+            particles.forEach((p, index) => {
+                p.update();
+                p.draw();
+
+                // Draw lines between close particles
+                for (let j = index + 1; j < particles.length; j++) {
+                    const other = particles[j];
+                    const dist = Math.hypot(p.x - other.x, p.y - other.y);
+                    if (dist < 100) {
+                        const activeColor = getComputedStyle(document.body).getPropertyValue('--accent-primary-rgb').trim();
+                        const alpha = (1 - (dist / 100)) * 0.08;
+                        ctx.strokeStyle = `rgba(${activeColor}, ${alpha})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(p.x, p.y);
+                        ctx.lineTo(other.x, other.y);
+                        ctx.stroke();
+                    }
+                }
+            });
+
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+
+
+        /* --------------------------------------------------------------------------
+           3. ACCENT THEME DROPDOWN SWITCHER
+           -------------------------------------------------------------------------- */
+        const themeBtn = document.getElementById('theme-btn');
+        const themeDropdown = document.getElementById('theme-dropdown');
+        const themeOpts = document.querySelectorAll('.theme-opt');
+
+        themeBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            themeDropdown.classList.toggle('active');
+        });
+
+        document.addEventListener('click', () => {
+            themeDropdown.classList.remove('active');
+        });
+
+        function setAccentTheme(themeName) {
+            document.body.setAttribute('data-theme', themeName);
+            themeOpts.forEach(opt => {
+                if (opt.getAttribute('data-theme') === themeName) {
+                    opt.classList.add('active');
+                } else {
+                    opt.classList.remove('active');
+                }
+            });
+            localStorage.setItem('portfolio-accent-theme', themeName);
+        }
+
+        themeOpts.forEach(opt => {
+            opt.addEventListener('click', (e) => {
+                const targetTheme = opt.getAttribute('data-theme');
+                setAccentTheme(targetTheme);
+            });
+        });
+
+        // Load theme from cache
+        const cachedTheme = localStorage.getItem('portfolio-accent-theme');
+        if (cachedTheme) {
+            setAccentTheme(cachedTheme);
+        }
+
+
+        /* --------------------------------------------------------------------------
+           4. MOBILE NAVIGATION DRAWER
+           -------------------------------------------------------------------------- */
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        mobileToggle.addEventListener('click', () => {
+            mobileToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Intersection Observer highlights
+        const observerOptions = {
+            root: null,
+            rootMargin: '-30% 0px -60% 0px',
+            threshold: 0
+        };
+
+        const sections = document.querySelectorAll('section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.add('active');
+                        } else {
+                            link.classList.remove('active');
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => observer.observe(section));
+
+
+        /* --------------------------------------------------------------------------
+           5. 3D PARALLAX TILT EFFECT
+           -------------------------------------------------------------------------- */
+        const tiltCards = document.querySelectorAll('#game-card, #terminal-card, .wish-item, .jurusan-container');
+
+        tiltCards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const rotateX = ((centerY - y) / centerY) * 6; // Limit max tilt to 6 deg for elegance
+                const rotateY = ((x - centerX) / centerX) * 6;
+
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+
+                card.style.setProperty('--mouse-x', `${(x / rect.width) * 100}%`);
+                card.style.setProperty('--mouse-y', `${(y / rect.height) * 100}%`);
+            });
+
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = '';
+                card.style.removeProperty('--mouse-x');
+                card.style.removeProperty('--mouse-y');
+            });
+        });
+
+
+        /* --------------------------------------------------------------------------
+           6. INTERACTIVE COMMAND TERMINAL SIMULATOR
+           -------------------------------------------------------------------------- */
+        const terminalBody = document.getElementById('terminal-body');
+        const terminalInput = document.getElementById('terminal-input');
+        const terminalOutput = document.getElementById('terminal-output');
+
+        const shellCommands = {
+            help: () => `
+Kumpulan perintah yang tersedia:
+  <span class="text-accent">biodata</span>   : Tampilkan informasi biodata lengkap Nayla
+  <span class="text-accent">skills</span>    : Tampilkan keahlian programming & game
+  <span class="text-accent">hobi</span>      : Detail hobi main game
+  <span class="text-accent">wishlist</span>  : Status pencapaian 5 impian
+  <span class="text-accent">neofetch</span>  : Info spesifikasi dev & sekolah
+  <span class="text-accent">theme</span>     : Ganti warna tema aksen (e.g. 'theme green')
+  <span class="text-accent">clear</span>     : Bersihkan riwayat console terminal
+`,
+            biodata: () => `
+<span class="text-accent">biodata.json:</span>
+{
+  "namaLengkap": "Mohammad Labib Nayla Fahmi",
+  "panggilan": "Nayla",
+  "asalSekolah": "SMK Umar Fatah Rembang",
+  "alamat": "Pancur, Rembang, Jawa Tengah"
+}
+`,
+            skills: () => `
+<span class="text-accent">Developer Skills & Tools:</span>
+  HTML5/CSS3      [████████░░] 80% (Aesthetic Design)
+  JavaScript      [██████░░░░] 60% (Interactive Logic)
+  Git/GitHub      [███████░░░] 70% (Versioning)
+  Gaming Logic    [█████████░] 90% (Reflex & Strategy)
+`,
+            hobi: () => `
+<span class="text-accent">Gaming Profile:</span>
+  Hobi Utama      : Main Game 🎮
+  Genre Favorit   : FPS / MOBA / RPG
+  Habit           : Push rank di kala weekend & chill di weekday
+  Current Quest   : Mencapai rank tertinggi & merakit setup PC
+`,
+            wishlist: () => `
+<span class="text-accent">Nayla's 5 Wishlist Status:</span>
+  [ ] iPhone 17 (Nabung...)
+  [ ] Macbook Terbaru (Coding engine...)
+  [ ] Mobil Lamborghini (Dreaming...)
+  [ ] Rumah Mewah 5 Lantai (Setup room...)
+  [x] Masuk Surga (Paling utama! Aamiin 🤲)
+`,
+            neofetch: () => `
+   <span class="text-accent">/\_/\</span>         guest@nayla-dev
+  <span class="text-accent">( o.o )</span>        ---------------
+   <span class="text-accent">&gt; ^ &lt;</span>         OS      : NaylaOS v2026.06
+                 Host    : SMK Umar Fatah Laptop
+                 Uptime  : 24/7 coding & gaming
+                 Shell   : Monospace Shell v1.2
+                 School  : SMK Umar Fatah Rembang
+                 Loc     : Rembang, Central Java
+`,
+            clear: () => {
+                terminalOutput.innerHTML = '';
+                return '';
+            }
+        };
+
+        // Scroll helper
+        function scrollTerminal() {
+            terminalBody.scrollTop = terminalBody.scrollHeight;
+        }
+
+        // Focus input when clicking anywhere on terminal card
+        document.getElementById('terminal-card').addEventListener('click', () => {
+            terminalInput.focus();
+        });
+
+        terminalInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                const rawInput = terminalInput.value;
+                const trimmedInput = rawInput.trim();
+                terminalInput.value = '';
+
+                if (trimmedInput === '') return;
+
+                // Echo the command entered
+                const cmdLine = document.createElement('div');
+                cmdLine.className = 'terminal-line';
+                cmdLine.innerHTML = `<span class="terminal-prompt">guest@nayla-dev:~$</span> ${rawInput}`;
+                terminalOutput.appendChild(cmdLine);
+
+                // Command Parser
+                const args = trimmedInput.toLowerCase().split(' ');
+                const command = args[0];
+                const parameter = args[1];
+
+                let outputText = '';
+
+                if (command === 'theme') {
+                    if (parameter && ['lavender', 'cyan', 'green', 'pink', 'peach'].includes(parameter)) {
+                        setAccentTheme(parameter);
+                        outputText = `Tema aksen berhasil diset ke <span class="text-accent">${parameter}</span>!`;
+                    } else {
+                        outputText = `Gunakan format: 'theme [nama_tema]'.<br>Pilihan tema: lavender, cyan, green, pink, peach.`;
+                    }
+                } else if (shellCommands[command]) {
+                    outputText = shellCommands[command]();
+                } else {
+                    outputText = `Command not found: '${command}'. Ketik 'help' untuk daftar perintah.`;
+                }
+
+                if (outputText !== '') {
+                    const resultLine = document.createElement('div');
+                    resultLine.className = 'terminal-line';
+                    resultLine.innerHTML = outputText;
+                    terminalOutput.appendChild(resultLine);
+                }
+
+                scrollTerminal();
+            }
+        });
+
+
+        /* --------------------------------------------------------------------------
+           7. HOBI CARD TABS MECHANISM
+           -------------------------------------------------------------------------- */
+        const gameTabs = document.querySelectorAll('.game-tab');
+        const tabPanes = document.querySelectorAll('.tab-pane');
+
+        gameTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const targetTab = tab.getAttribute('data-tab');
+
+                // Toggle Active Tab state
+                gameTabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                // Toggle Pane active state
+                tabPanes.forEach(pane => {
+                    pane.classList.remove('active');
+                    if (pane.id === `tab-${targetTab}`) {
+                        pane.classList.add('active');
+                    }
+                });
+            });
+        });
+
+        // Copy Discord ID Button inside Hobi Tab
+        const discordCopyBtn = document.getElementById('discord-copy-btn');
+        const discordBtnText = document.getElementById('discord-btn-text');
+        const discordCopySvg = document.getElementById('discord-copy-svg');
+
+        discordCopyBtn.addEventListener('click', () => {
+            const discordID = 'Nayla#1234';
+            navigator.clipboard.writeText(discordID).then(() => {
+                discordBtnText.innerText = 'Copied!';
+                discordCopyBtn.classList.add('success');
+
+                // Reset copy button styling after 2 seconds
+                setTimeout(() => {
+                    discordBtnText.innerText = 'Copy ID';
+                    discordCopyBtn.classList.remove('success');
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        });
+
+
+        /* --------------------------------------------------------------------------
+           8. INTERACTIVE WISHLIST AND PROGRESS BAR
+           -------------------------------------------------------------------------- */
+        const wishItems = document.querySelectorAll('.wish-item');
+        const trackerFill = document.getElementById('tracker-fill');
+        const trackerPct = document.getElementById('tracker-pct');
+        const trackerQuote = document.getElementById('tracker-quote');
+
+        const quotes = [
+            "Yuk, nyicil belajar coding biar impian lekas tercapai! 🚀",
+            "Makin banyak belajar, makin dekat dengan Lamborghini idaman! 🚗",
+            "Macbook kece sudah melambai di depan mata. Tetap semangat! 💻",
+            "Menabung dan berdoa, 5 lantai bukan cuma angan-angan! 🏡",
+            "Surga terjamin, impian duniawi siap menyusul! Aamiin 🤲✨",
+            "Luar biasa! Semua impian ditandai! Waktunya mewujudkannya! 🎉"
+        ];
+
+        function updateWishlistProgress() {
+            const totalWishes = wishItems.length;
+            let checkedWishes = 0;
+
+            wishItems.forEach(item => {
+                const checkbox = item.querySelector('.wish-checkbox');
+                if (checkbox.classList.contains('checked')) {
+                    checkedWishes++;
+                    item.classList.add('completed-style');
+                } else {
+                    item.classList.remove('completed-style');
+                }
+            });
+
+            // Calculate percentage
+            const percentage = Math.round((checkedWishes / totalWishes) * 100);
+            trackerFill.style.width = `${percentage}%`;
+            trackerPct.innerText = `${percentage}%`;
+
+            // Adjust interactive quotes based on progress
+            if (percentage === 100) {
+                trackerQuote.innerText = quotes[5];
+                triggerConfetti();
+            } else if (percentage >= 80) {
+                trackerQuote.innerText = quotes[4];
+            } else if (percentage >= 60) {
+                trackerQuote.innerText = quotes[3];
+            } else if (percentage >= 40) {
+                trackerQuote.innerText = quotes[2];
+            } else if (percentage >= 20) {
+                trackerQuote.innerText = quotes[1];
+            } else {
+                trackerQuote.innerText = quotes[0];
+            }
+        }
+
+        // Add click listener to checkbox buttons
+        wishItems.forEach(item => {
+            const btn = item.querySelector('.wish-checkbox-btn');
+            const checkbox = item.querySelector('.wish-checkbox');
+            const checkIcon = item.querySelector('.check-icon');
+
+            btn.addEventListener('click', () => {
+                checkbox.classList.toggle('checked');
+                checkIcon.classList.toggle('active');
+                updateWishlistProgress();
+            });
+        });
+
+        // Initialize progress
+        updateWishlistProgress();
+
+
+        /* --------------------------------------------------------------------------
+           9. CUSTOM CONFETTI CODE SYMBOLS EXPLOSION
+           -------------------------------------------------------------------------- */
+        const confettiCanvas = document.getElementById('confetti-canvas');
+        const cCtx = confettiCanvas.getContext('2d');
+        let confettiPieces = [];
+        let isConfettiActive = false;
+
+        const codeSymbols = ['{ }', '< >', ';', '++', '1', '0', 'dev', 'Nayla', 'SMK', '☕'];
+
+        function resizeConfettiCanvas() {
+            confettiCanvas.width = window.innerWidth;
+            confettiCanvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeConfettiCanvas);
+        resizeConfettiCanvas();
+
+        class ConfettiPiece {
+            constructor() {
+                this.x = Math.random() * confettiCanvas.width;
+                this.y = Math.random() * -100 - 20;
+                this.symbol = codeSymbols[Math.floor(Math.random() * codeSymbols.length)];
+                this.size = Math.random() * 12 + 10;
+                this.speedX = Math.random() * 4 - 2;
+                this.speedY = Math.random() * 3 + 2;
+                this.rotation = Math.random() * 360;
+                this.rotationSpeed = Math.random() * 2 - 1;
+                // Get theme color accents for symbols
+                const colors = ['#b4befe', '#f5c2e7', '#a6e3a1', '#89b4fa', '#f9e2af', '#f38ba8'];
+                this.color = colors[Math.floor(Math.random() * colors.length)];
+            }
+
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                this.rotation += this.rotationSpeed;
+            }
+
+            draw() {
+                cCtx.save();
+                cCtx.translate(this.x, this.y);
+                cCtx.rotate(this.rotation * Math.PI / 180);
+                cCtx.fillStyle = this.color;
+                cCtx.font = `bold ${this.size}px 'JetBrains Mono', monospace`;
+                cCtx.fillText(this.symbol, 0, 0);
+                cCtx.restore();
+            }
+        }
+
+        function triggerConfetti() {
+            if (isConfettiActive) return;
+            isConfettiActive = true;
+            confettiPieces = [];
+
+            // Spawn 100 developer symbols
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    confettiPieces.push(new ConfettiPiece());
+                }, i * 15);
+            }
+
+            // Animate
+            function animateConfetti() {
+                cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+                let activePieces = 0;
+
+                confettiPieces.forEach(p => {
+                    p.update();
+                    p.draw();
+                    if (p.y < confettiCanvas.height) {
+                        activePieces++;
+                    }
+                });
+
+                if (activePieces > 0) {
+                    requestAnimationFrame(animateConfetti);
+                } else {
+                    isConfettiActive = false;
+                    cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+                }
+            }
+            requestAnimationFrame(animateConfetti);
+        }
+    </script>
+</body>
+
+</html>
